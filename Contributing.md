@@ -106,15 +106,17 @@ changes
 
 Avant d’ouvrir une pull request, vérifier que :
 
-* le code est fonctionnel
-* le code est formaté
-* les tests nécessaires ont été ajoutés ou mis à jour
-* les tests passent en local
-* le projet build correctement
-* aucun conflit Git n’est présent
-* aucun fichier sensible n’a été ajouté
-* le ticket Jira est référencé
-* le titre et la description de la PR sont clairs
+- [ ] Ma branche est à jour avec develop
+- [ ] Le code est formaté
+- [ ] Le projet build correctement
+- [ ] Les tests passent en local
+- [ ] J’ai ajouté ou mis à jour les tests nécessaires
+- [ ] Aucun secret n’est présent dans le code
+- [ ] Aucun console.log inutile n’est présent côté frontend
+- [ ] Les logs backend utilisent le logger prévu
+- [ ] La documentation est mise à jour si nécessaire
+- [ ] Le ticket Jira est référencé si nécessaire
+- [ ] La PR a un titre et une description clairs
 
 ---
 
@@ -165,6 +167,24 @@ Une PR ne peut être mergée que si :
 * les commentaires bloquants de review sont traités.
 
 Un développeur ne doit pas merger son propre code sans review externe.
+
+---
+
+## 3.4 Refus de pull request
+
+Une pull request peut être refusée si :
+
+* les tests sont absents
+* la CI échoue
+* le code ne build pas
+* le nommage est imprécis ou incohérent
+* le code est difficile à lire
+* la logique métier est mal structurée
+* les conventions ne sont pas respectées
+* des logs de debug sont présents
+* des informations sensibles sont exposés
+* la PR est trop large et mélange plusieurs sujets
+* la documentation nécessaire n’est pas mise à jour
 
 ---
 
@@ -286,43 +306,5 @@ Le processus est le suivant :
 3. Une décision est prise collectivement lorsque possible.
 4. En cas de blocage, la décision finale revient au responsable désigné du périmètre ou au décisionnaire final du projet.
 5. Toute décision structurante doit être documentée.
-
----
-
-## 8. Refus de pull request
-
-Une pull request peut être refusée si :
-
-* les tests sont absents
-* la CI échoue
-* le code ne build pas
-* le nommage est imprécis ou incohérent
-* le code est difficile à lire
-* la logique métier est mal structurée
-* les conventions ne sont pas respectées
-* des logs de debug sont présents
-* des informations sensibles sont exposés
-* la PR est trop large et mélange plusieurs sujets
-* la documentation nécessaire n’est pas mise à jour
-
----
-
-## 9. Checklist avant PR
-
-Avant d’ouvrir une pull request, vérifier :
-
-```markdown
-- [ ] Ma branche est à jour avec develop
-- [ ] Le code est formaté
-- [ ] Le projet build correctement
-- [ ] Les tests passent en local
-- [ ] J’ai ajouté ou mis à jour les tests nécessaires
-- [ ] Aucun secret n’est présent dans le code
-- [ ] Aucun console.log inutile n’est présent côté frontend
-- [ ] Les logs backend utilisent le logger prévu
-- [ ] La documentation est mise à jour si nécessaire
-- [ ] Le ticket Jira est référencé si nécessaire
-- [ ] La PR a un titre et une description clairs
-```
 
 La priorité est la qualité à long terme. La rapidité de livraison ne doit pas se faire au détriment de la stabilité, de la sécurité ou de la maintenabilité du projet.
