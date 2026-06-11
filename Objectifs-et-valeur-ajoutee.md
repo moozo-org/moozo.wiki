@@ -15,31 +15,11 @@ Moozo doit couvrir plusieurs étapes de l’événement :
 
 ## Objectifs fonctionnels
 
-Les principaux objectifs fonctionnels sont les suivants :
-
-### Centraliser les informations de l’événement
-
-Moozo doit permettre de regrouper les informations importantes au même endroit : nom de l’événement, date, lieu, programmation, invités, plan de table et options activées.
-
-### Simplifier la gestion des invités
-
-La plateforme doit permettre à l’organisateur d’ajouter, modifier, supprimer et suivre les invités.
-
-Elle doit aussi permettre l’envoi des RSVP et le suivi des réponses.
-
-### Faciliter la coordination le jour de l’événement
-
-Moozo doit aider les invités à accéder aux informations utiles, comme le programme ou le plan de table.
-
-L’objectif est de réduire les incertitudes et les échanges dispersés le jour de l’événement.
-
-### Favoriser les interactions et le partage
-
-La plateforme doit permettre aux participants de partager des photos et de retrouver plus facilement les souvenirs liés à l’événement.
-
-### Intégrer les prestataires
-
-Moozo doit proposer un espace permettant aux prestataires de présenter leurs services, d’être contactés par les organisateurs et de participer à l’organisation d’un événement.
+* Centraliser les informations de l’événement
+* Simplifier la gestion des invités
+* Faciliter la coordination le jour de l’événement
+* Favoriser les interactions et le partage
+* Intégrer les prestataires
 
 ## Valeur ajoutée
 
@@ -60,15 +40,6 @@ Moozo apporte notamment :
 
 Certaines solutions du marché se concentrent sur des usages spécifiques, comme la billetterie, la gestion d’inscriptions, les événements professionnels ou certains aspects du mariage.
 
-Moozo vise une approche plus globale en réunissant plusieurs besoins dans une même plateforme :
-
-- Invitations.
-- RSVP.
-- Plan de table.
-- Navigation dans la salle.
-- Partage de photos.
-- Reconnaissance faciale des invités.
-- Interactions sociales.
-- Catalogue de prestataires.
+Moozo vise une approche plus globale en réunissant plusieurs besoins dans une même plateforme.
 
 Cette approche permet de couvrir l’événement depuis les premières étapes d’organisation jusqu’aux souvenirs partagés après celui-ci.
