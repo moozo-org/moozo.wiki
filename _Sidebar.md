@@ -7,7 +7,7 @@
 - [Objectifs et valeur ajoutée](Objectifs-et-valeur-ajoutee)
 
 ## Organisation
-- [Organisation de l’équipe](Organisation-de-l-equipe)
+- [Organisation de l’équipe](Organisation-de-l'%C3%A9quipe-(OBS))
 - [Structure du projet](Structure-du-projet)
 - [Outils](Outils)
 - [Planning](Planning)
