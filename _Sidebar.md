@@ -25,7 +25,7 @@
 - [Contribution](Contribution)
 
 ## Dépôts
-- [Wiki Moozo](Moozo)
-- [Wiki Backend](Backend)
-- [Wiki Frontend Web](Frontend-Web)
-- [Wiki Frontend Mobile](Frontend-Mobile)
+- [Wiki Moozo](https://github.com/moozo-org/moozo/wiki)
+- [Wiki Backend](https://github.com/moozo-org/backend/wiki)
+- [Wiki Frontend Web](https://github.com/moozo-org/frontend-web/wiki)
+- [Wiki Frontend Mobile](https://github.com/moozo-org/frontend-mobile/wiki)
