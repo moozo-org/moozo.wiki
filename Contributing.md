@@ -4,9 +4,9 @@ Cette page du wiki fait référence aux points globaux à suivre lors du dévelo
 
 ---
 
-## 1. Workflow Git
+## Workflow Git
 
-### 1.1 Branches principales
+### Branches principales
 
 Le projet utilise les branches principales suivantes :
 
@@ -22,7 +22,7 @@ Aucun commit direct n’est autorisé sur `main` ou `develop`.
 
 ---
 
-### 1.2 Création d’une branche
+### Création d’une branche
 
 Avant de commencer une tâche, se placer sur `develop`, récupérer la dernière version du projet, puis créer une branche dédiée.
 
@@ -44,7 +44,7 @@ refactor/MOOZO-61-auth-service
 
 ---
 
-### 1.3 Développement
+### Développement
 
 Pendant le développement, les règles suivantes sont obligatoires :
 
@@ -60,7 +60,7 @@ Pendant le développement, les règles suivantes sont obligatoires :
 
 ---
 
-## 2. Conventions de commits
+## Conventions de commits
 
 Les commits suivent une convention inspirée de Conventional Commits.
 
@@ -100,9 +100,9 @@ changes
 
 ---
 
-## 3. Pull Request
+## Pull Request
 
-### 3.1 Conditions avant ouverture
+### Conditions avant ouverture
 
 Avant d’ouvrir une pull request, vérifier que :
 
@@ -120,7 +120,7 @@ Avant d’ouvrir une pull request, vérifier que :
 
 ---
 
-### 3.2 Format recommandé pour une PR
+### Format recommandé pour une PR
 
 Le titre doit résumer précisément le changement.
 
@@ -155,7 +155,7 @@ Indiquer les limites, risques ou éléments à vérifier pendant la review.
 
 ---
 
-### 3.3 Validation d’une PR
+### Validation d’une PR
 
 Une PR ne peut être mergée que si :
 
@@ -170,7 +170,7 @@ Un développeur ne doit pas merger son propre code sans review externe.
 
 ---
 
-## 3.4 Refus de pull request
+### Refus de pull request
 
 Une pull request peut être refusée si :
 
@@ -188,7 +188,7 @@ Une pull request peut être refusée si :
 
 ---
 
-## 4. Gestion Jira
+## Gestion Jira
 
 Jira est utilisé pour suivre les tâches, bugs, user stories et décisions liées au projet.
 
@@ -226,9 +226,7 @@ Closes MOOZO-42
 
 ---
 
-## 5. Standards de code
-
-### 5.1 Règles générales
+## Standards de code
 
 Le code doit être :
 
@@ -253,9 +251,9 @@ Les règles générales sont les suivantes :
 
 ---
 
-## 6. Qualité et sécurité
+## Qualité et sécurité
 
-### 6.1 Règles qualité
+### Règles qualité
 
 Avant d’ouvrir une PR, vérifier que :
 
@@ -269,7 +267,7 @@ Avant d’ouvrir une PR, vérifier que :
 
 ---
 
-### 6.2 Règles de sécurité
+### Règles de sécurité
 
 Il est interdit de commiter :
 
@@ -288,7 +286,7 @@ Toute erreur retournée à un utilisateur doit être contrôlée afin d’évite
 
 ---
 
-## 7. Règles de décision technique
+## Règles de décision technique
 
 En cas de désaccord technique, la décision doit être prise selon des critères objectifs :
 
