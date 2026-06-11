@@ -24,7 +24,7 @@
 - [Onboarding](Onboarding)
 - [Contribution](Contribution)
 
-## Dépôts
+## Wiki
 - [Wiki Moozo](https://github.com/moozo-org/moozo/wiki)
 - [Wiki Backend](https://github.com/moozo-org/backend/wiki)
 - [Wiki Frontend Web](https://github.com/moozo-org/frontend-web/wiki)
