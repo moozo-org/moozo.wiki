@@ -1,8 +1,7 @@
 # Moozo Wiki
 
 ## Démarrage
-- [Accueil](Home)
-- [Présentation du projet](Presentation-du-projet)
+- [Présentation du projet](Home)
 - [Contexte et problématique](Contexte-et-problematique)
 - [Objectifs et valeur ajoutée](Objectifs-et-valeur-ajoutee)
 
