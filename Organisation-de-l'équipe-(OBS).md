@@ -13,7 +13,7 @@ Cependant, afin d’éviter tout blocage décisionnel :
 
 ### Cartographie des compétences 
 
-La cartographie des compétences est maintenue dans le fichier [MOOZO.xlsx](https://epitechfr-my.sharepoint.com/:x:/r/personal/gregoire_vaillant_epitech_eu/Documents/T-ESP/MOOZO.xlsx?d=wf0a31c47e699439e95254b8becd614a7&csf=1&web=1&e=JkJ27l), dans l’onglet dédié aux compétences de l’équipe. 
+La cartographie des compétences est maintenue dans le fichier [MOOZO.xlsx](https://epitechfr-my.sharepoint.com/:x:/r/personal/gregoire_vaillant_epitech_eu/_layouts/15/Doc.aspx?sourcedoc=%7BF0A31C47-E699-439E-9525-4B8BECD614A7%7D&file=MOOZO.xlsx&action=default&mobileredirect=true), dans l’onglet dédié aux compétences de l’équipe. 
 
 Ce fichier permet d’identifier rapidement : 
 
