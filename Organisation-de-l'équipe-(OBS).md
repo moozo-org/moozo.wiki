@@ -1,4 +1,3 @@
-## Structure organisationnelle du projet (OBS) 
 <br/>
 <div align="center">
   <img width="391" height="271" alt="OBS" src="https://github.com/user-attachments/assets/67c47310-d486-4e36-8df9-261f929afd53" />
