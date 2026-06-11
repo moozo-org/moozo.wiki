@@ -2,8 +2,6 @@ Ce document définit les règles de contribution au projet Moozo. Il doit être 
 
 Cette page du wiki fait référence aux points globaux à suivre lors du développement de l’application Moozo. Un détail de contribution pour chaque projet est disponible.
 
----
-
 ## Workflow Git
 
 ### Branches principales
@@ -19,8 +17,6 @@ Le projet utilise les branches principales suivantes :
 * `test/nom-test` : ajout ou modification de tests
 
 Aucun commit direct n’est autorisé sur `main` ou `develop`.
-
----
 
 ### Création d’une branche
 
@@ -42,8 +38,6 @@ fix/MOOZO-58-email-validation
 refactor/MOOZO-61-auth-service
 ```
 
----
-
 ### Développement
 
 Pendant le développement, les règles suivantes sont obligatoires :
@@ -57,8 +51,6 @@ Pendant le développement, les règles suivantes sont obligatoires :
 * ne pas commit tokens, clés API ou fichiers `.env`
 * vérifier que le projet build correctement
 * vérifier que les tests passent en local
-
----
 
 ## Conventions de commits
 
@@ -98,8 +90,6 @@ wip
 changes
 ```
 
----
-
 ## Pull Request
 
 ### Conditions avant ouverture
@@ -117,8 +107,6 @@ Avant d’ouvrir une pull request, vérifier que :
 - [ ] La documentation est mise à jour si nécessaire
 - [ ] Le ticket Jira est référencé si nécessaire
 - [ ] La PR a un titre et une description clairs
-
----
 
 ### Format recommandé pour une PR
 
@@ -153,8 +141,6 @@ MOOZO-XX
 Indiquer les limites, risques ou éléments à vérifier pendant la review.
 ```
 
----
-
 ### Validation d’une PR
 
 Une PR ne peut être mergée que si :
@@ -167,8 +153,6 @@ Une PR ne peut être mergée que si :
 * les commentaires bloquants de review sont traités.
 
 Un développeur ne doit pas merger son propre code sans review externe.
-
----
 
 ### Refus de pull request
 
@@ -185,8 +169,6 @@ Une pull request peut être refusée si :
 * des informations sensibles sont exposés
 * la PR est trop large et mélange plusieurs sujets
 * la documentation nécessaire n’est pas mise à jour
-
----
 
 ## Gestion Jira
 
@@ -224,8 +206,6 @@ ou dans la description :
 Closes MOOZO-42
 ```
 
----
-
 ## Standards de code
 
 Le code doit être :
@@ -249,8 +229,6 @@ Les règles générales sont les suivantes :
 * gérer explicitement les erreurs
 * ne pas masquer une erreur sans justification.
 
----
-
 ## Qualité et sécurité
 
 ### Règles qualité
@@ -264,8 +242,6 @@ Avant d’ouvrir une PR, vérifier que :
 * les logs inutiles sont supprimés
 * la documentation est mise à jour si nécessaire
 * les changements sont cohérents avec l’architecture existante.
-
----
 
 ### Règles de sécurité
 
@@ -283,8 +259,6 @@ Les secrets doivent être stockés dans un gestionnaire adapté ou dans les vari
 Toute entrée utilisateur doit être validée côté backend.
 
 Toute erreur retournée à un utilisateur doit être contrôlée afin d’éviter d’exposer des informations internes.
-
----
 
 ## Règles de décision technique
 
