@@ -21,8 +21,8 @@
 - [Workflow de développement](Workflow-de-developpement)
 - [Normes de code](Normes-de-code)
 - [Stratégie de tests](Strategie-de-tests)
-- [Onboarding](Documentation-Onboarding)
-- [Contribution](Documentation-Contribution)
+- [Onboarding](Onboarding)
+- [Contribution](Contribution)
 
 ## Dépôts
 - [Wiki Moozo](Moozo)
