@@ -1,5 +1,3 @@
-# MOOZO
-
 ## Bienvenue sur le wiki de Moozo !
 
 Moozo réinvente l’organisation d’événements pour trois acteurs clés :  
